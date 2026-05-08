@@ -109,5 +109,38 @@ body{
 .right-block__list{
     padding-top: 5px;
     color: hsl(204, 43%, 93%);
-    
+
+}
+
+@media (max-width:767px) {
+    .container{
+        padding: 15px;
+    }
+    .card-blocks{
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 475px) {
+    .component{
+        box-shadow: none;
+    }
+    .card-vertical{
+        gap: 16px;
+        padding: 20px;
+    }
+    .vertical-card__title{
+        font-size: 24px;
+    }
+    .vertical-card__sub-title{
+        font-size: 18px;
+    }
+    .vertical-card__text{
+        font-size: 16px;
+    }
+    .block-left{
+        padding: 20px;
+    }
+    .block-right{
+        padding: 20px;
+    }
 }
