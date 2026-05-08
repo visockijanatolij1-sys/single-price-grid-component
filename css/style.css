@@ -1,0 +1,113 @@
+*{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(204, 43%, 93%);
+    font-size: 16px;
+    font-family: "Karla", sans-serif;
+}
+.wrapper{
+    max-width: 1440px;
+    margin: 0 auto;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    max-width: 1120px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+.component{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 890px;
+    width: 100%;
+    box-shadow: 0px 8px 15px 5px  #333;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.card-vertical{
+    grid-column: 1 / -1;
+    padding: 45px 30px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.vertical-card__title{
+    color: hsl(179, 62%, 43%);
+    font-weight: 700;
+    font-size: 34px;
+}
+.vertical-card__sub-title{
+    color: hsl(71, 73%, 54%);
+}
+.vertical-card__text{
+    color: hsl(218, 22%, 67%);
+}
+.card-blocks{
+    grid-column: 1 /-1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%; 
+}
+.block-left{
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: hsl(179, 58%, 37%);
+
+}
+.left-block__title{
+    color: hsl(204, 43%, 93%);
+    font-weight: 700;
+    font-size: 24px;
+}
+.left-block__prices{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+}
+.left-block__price{
+    color: #fff;
+    font-size: 30px;
+    font-weight: 700;
+}
+.left-block__per-time{
+    color: hsl(204, 43%, 93%);
+    font-size: 18px;
+}
+.left-block__text{
+    color: hsl(204, 43%, 93%);
+    font-size: 18px;
+}
+.left-block__button{
+    padding: 16px 0;
+    background-color: hsl(71, 73%, 54%);
+    color: hsl(204, 43%, 93%);
+    border-radius: 8px;
+}
+.block-right{
+    padding: 40px;
+    background-color: hsl(179, 62%, 43%);
+}
+.right-block__title{
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+}
+.right-block__menu{
+    list-style-type: none;
+}
+.right-block__list{
+    padding-top: 5px;
+    color: hsl(204, 43%, 93%);
+    
+}
